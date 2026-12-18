@@ -1,0 +1,1 @@
+{"name":"cubix","version":"1.0.0","description":"Cubix: jogo de blocos 3D multiplayer com chat","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
